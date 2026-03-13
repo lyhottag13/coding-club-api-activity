@@ -1,0 +1,18 @@
+body {
+    background: black;
+    color: white;
+    font-size: 30px;
+}
+
+.wd {
+    font-family: 'wingdings';
+    font-size: 50px;
+}
+
+a:visited {
+    color: blue;
+}
+
+.colored {
+    color: rgb(121, 121, 255);
+}

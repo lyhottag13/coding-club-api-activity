@@ -1,0 +1,7 @@
+img {
+    position: absolute;
+    bottom: 0;
+    left: 70vw;
+    transform: translateX(-50%);
+    height: 70vh;
+}
